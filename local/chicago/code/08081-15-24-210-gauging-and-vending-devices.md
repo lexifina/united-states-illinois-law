@@ -1,0 +1,5 @@
+# 15-24-210 Gauging and vending devices.
+
+All flammable liquids, except motor fuels, shall be dispensed through gauging or vending devices which shall be of substantial construction and firmly secured to concrete or masonry foundations, which shall be so located and designed as to prevent motor vehicles damaging such systems, except as permitted under Section 15-24-360. Systems wherein continuous pressure is maintained on the flammable liquid storage tank in connection with gauging or vending devices shall not be permitted unless the hazard of the material is such that no other method of dispensing through gauging or vending devices is possible. The use of aboveground flammable liquid storage tanks, or tank cars or tank trucks, in connection with flammable liquid vending or gauging devices, shall not be permitted except as provided in Section 15-24-221. Tank trucks or tank cars shall not be used to store flammable liquids while the liquid is being used.
+
+(Prior code § 129.1-18; Amend Coun. J. 2-16-89, p. 24942; 5-2-95, p. 73)
