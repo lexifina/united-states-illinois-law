@@ -1,0 +1,5 @@
+# 7-28-460 Substances that scatter in wind.
+
+No lime, ashes, coal, dry sand, hair, feathers, or other substance that may be scattered by the wind, shall be sifted through a sieve, agitated, or exposed. No mat, carpet, or cloth shall be shaken or beaten, nor any cloth, yarn, garment, material, or substance be scoured, cleaned, or hung, nor shall any business be conducted over or in any public way, or where particles set in motion therefrom will pass into any public way, or into any occupied premises. No usual or reasonable precaution shall be omitted by any person to prevent fragments or other substances from falling, or dust and light material from flying, into any public way or into any place or building from any building or structure while the same is being altered, repaired, or demolished. Any person who violates this section shall be subject to a fine of not less than $300.00 and not more than $1,000.00 for each offense. Each day that such a violation continues shall be considered a separate and distinct offense.
+
+(Prior code § 99-38; Amend Coun. J. 11-15-00, p. 46866, § 1)
