@@ -1,0 +1,5 @@
+# 2-120-670 Public hearing – Notice requirements.
+
+Prior to conducting a public hearing under this Chapter 2-120, the commission shall give written notice of the date, time, and place of the hearing to any owner of the subject property. The commission shall also cause to be posted, for a period of not less than 15 days immediately preceding the hearing, a notice stating the time, date, place, and matter to be considered at the hearing. The notice shall be prominently displayed on the place, building, object or structure, or on the public ways abutting the property, and, in the case of designation of areas or districts, the notices shall be placed on the principal boundaries thereof. In addition, not less than 15 days prior to the hearing, the commission shall cause a legal notice to be published in a newspaper of general circulation in the City of Chicago setting forth the nature of the hearing, the property, area, or district involved, and the date, time, and place of the scheduled public hearing.
+
+(Prior code § 21-70; Added Coun. J. 3-11-87, p. 40272)
