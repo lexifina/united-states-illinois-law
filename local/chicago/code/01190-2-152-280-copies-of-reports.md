@@ -1,0 +1,5 @@
+# 2-152-280 Copies of reports.
+
+Any edition of an annual or special report issued by the head of a department, board or other agency of the city government shall be approved by the city council as to the number of copies. The number of copies of any such report to be set aside for the use of the department, board or other agency issuing the same, and the number of such copies which shall be made available for distribution or sale, shall be determined and fixed by a board consisting of a representative of the Chicago Public Library, chosen by the president of the board of directors, a representative of the finance committee of the city council and the head of the department, board or agency issuing such report. Provided, however, that nothing herein shall be construed to apply to orders, regulations, instructions, directions, notices, leaflets or circulars of information printed for officials’ use and issued by a department, board or agency of the city government.
+
+(Prior code § 25-24; Amend Coun. J. 12-13-00, p. 48076, § 4)
