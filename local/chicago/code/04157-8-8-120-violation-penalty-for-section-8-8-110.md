@@ -1,0 +1,5 @@
+# 8-8-120 Violation – Penalty for Section 8-8-110.
+
+Any person violating any of the provisions of Section 8-8-110 shall be deemed guilty of a misdemeanor and upon conviction thereof shall be fined in an amount not less than $100.00 nor more than $200.00 or be imprisoned for a period not exceeding six months or be both so fined and imprisoned. Each day that such violation is committed or permitted to continue shall constitute a separate offense and shall be punishable as such hereunder. If more than one written, photographic, printed, sound, published material or videotape shall knowingly be sold, lent, displayed, offered to be sold, given away, circulated, distributed or in any way furnished or attempted to be furnished to any such person in violation of Section 8-8-110, the sale, loan, display, offer to sell, giving away, circulation, distribution or in any way furnishing or attempting to furnish to any such person of each separate written, photographic, printed, sound, published material or videotape shall constitute a separate offense and shall be punished as such hereunder.
+
+(Prior code § 192-10.2; Amend Coun. J. 11-26-86, p. 37627)
