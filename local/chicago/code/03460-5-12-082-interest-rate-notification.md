@@ -1,0 +1,5 @@
+# 5-12-082 Interest rate notification.
+
+The city comptroller, after computing the rate of interest on security deposit governed by this chapter, shall cause the new rate of security deposit interest to be published for five consecutive business days in two or more newspapers of general circulation in the city. The mayor shall direct the appropriate city department to prepare and publish for free public distribution at government offices, libraries, schools and community organizations, a pamphlet or brochure describing the respective rights, obligations and remedies of landlords and tenants with respect to security deposits, including the new interest rate as well as the interest rate for each of the prior two years. The commissioner shall also distribute the new rate of security deposit interest, as well as the interest rate for each of the prior two years, through public service announcements to all radio and television outlets broadcasting in the city.
+
+(Added Coun. J. 5-14-97, p. 45166)
