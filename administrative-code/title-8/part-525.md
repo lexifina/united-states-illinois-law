@@ -1,0 +1,5 @@
+# TITLE 8: AGRICULTURE AND ANIMALS
+
+## PART 525 SALVAGE WAREHOUSES AND STORES FOR FOODS, ALCOHOLIC LIQUORS, DRUGS AND COSMETICS (TRANSFERRED)
+
+SOURCE: Part transferred to the Department of Public Health (77 Ill. Adm. Code 725) at 8 Ill. Reg. 874, effective January 1, 1984.
