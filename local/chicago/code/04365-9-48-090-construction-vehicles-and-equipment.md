@@ -1,0 +1,5 @@
+# 9-48-090 Construction vehicles and equipment.
+
+Every motor vehicle of the second division operated on the public way in the course of a business consisting of any construction work requiring a permit under the building provisions of this Code or under the fire provisions of this Code, and every piece of mobile equipment so operated, and every trailer, cart and piece of equipment towed on the public way in the course of such a business, shall have displayed on its side the name of the business. The name shall be in letters no less than two inches high and one-half inch wide. Nothing in this section shall apply to any motor vehicle on which is affixed the insignia required under Section 18c-4701 of the Illinois Commercial Transportation Law, as amended. Any person who violates any provision of this section shall be subject to a fine of $100.00 for each violation. Whenever any vehicle or piece of equipment is operated in violation of the provisions of this section, the owner or the driver of the vehicle shall be deemed liable, and either may be prosecuted, for the violation.
+
+(Added Coun. J. 9-15-93, p. 37920)
