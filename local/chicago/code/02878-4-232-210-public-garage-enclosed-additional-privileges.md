@@ -1,0 +1,7 @@
+# 4-232-210 Public garage – Enclosed – Additional privileges.
+
+Every person licensed to conduct or operate a public garage – enclosed shall have the privilege of conducting or operating within the same building, structure, premises or enclosure the business of a car wash and the business of a filling station as defined in Section 4-108-010; provided, that the combined capacity of all containers or tanks, either portable or stationary, for the storage of ether, carbon bisulphite, gasoline, naphtha, benzole, hydrocarbon, liquefied petroleum gas, acetone, kerosene, turpentine or other flammable liquids having a flash point below 165 degrees Fahrenheit does not exceed 3,000 gallons. Where the combined capacity of all containers and tanks exceeds 3,000 gallons, a filling station license shall be required in addition to the public garage license. These flammable liquids shall be dispensed from pumps and containers within the garage; provided, further, that where such garage owner operates a filling station on the outside of the garage building or enclosure in such a manner that motor vehicles may approach thereto over a driveway and be supplied therefrom in the same manner as at other filling stations, all the provisions of this Code relating to filling stations shall apply with equal force to the filling station so operated by such garage owner.
+
+The additional privileges in this section conferred shall not be extended to public garage – not enclosed as defined in this chapter.
+
+(Added Coun. J. 12-9-92, p. 25465; Amend Coun. J. 4-16-97, p. 42588)
