@@ -1,0 +1,5 @@
+# 2-84-196 National Standardized Child Passenger Safety Training Course for police officers.
+
+The Superintendent of Police shall establish a Child Passenger Safety Program that shall require at least two police officers per district to complete and maintain certification in the 32-hour National Standardized Child Passenger Safety Training Course developed by the National Highway Traffic Safety Administration, which is designed to provide the basic technical skills, experience and knowledge of the proper use and installation of child passenger safety seats. The assigned police officers shall take the necessary continuing education course(s) as recommended by the national certifying body to maintain certification as a Child Passenger Safety Technician. The education and inspections shall occur on a weekly basis by appointment only at the discretion of the District Commander. Information regarding the Child Passenger Safety Program shall be made available on the Chicago Police Department’s website and through the City of Chicago’s 311 Service Center.
+
+(Added Coun. J. 9-13-06, p. 85190, § 2)
