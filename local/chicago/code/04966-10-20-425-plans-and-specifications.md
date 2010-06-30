@@ -1,0 +1,5 @@
+# 10-20-425 Plans and specifications.
+
+No use of public way permit shall be issued for any driveway until plans indicating the location, configuration and specifications therefor and the use of the property with which the proposed driveway is to be connected, including a description of the type of business activity to be conducted on the property, have been submitted and to approved by the commissioner, who may refer said plans and specifications to other appropriate departments for review and advice. No alteration or change from the terms of said permit, including any change in the use of or type of business activity conducted on the property to which the driveway is connected, and, with respect to a Class B permit, any change in ownership, shall be made without the written consent thereto of the commissioner.
+
+(Prior code § 33-19; Amend Coun. J. 5-4-94, p. 49718; Amend Coun. J. 1-14-97, p. 37762, § 32; Amend Coun. J. 6-9-99, p. 5453; Amend Coun. J. 5-14-08, p. 27488, § 1; Amend Coun. J. 6-30-10, p. 95412, § 1)
