@@ -1,0 +1,5 @@
+# 2-154-020 Information to be kept current.
+
+All disclosures and information shall be current as of the date upon which the application is presented to the city council or other city agency, and shall be maintained current until such time as the city council or other city agency shall take action on the application. Provided, however, that all disclosures and information pertaining to matters resulting in ineligibility to do business with the city under Article I of Chapter 1-23 of this Code shall be maintained current as of the date upon which the application is presented to the city council or other city agency, and until such time as the city council or other city agency shall take action on the application, and thereafter at all times while the person or entity required to provide disclosures and information is engaged in doing business with the city pursuant to an ordinance, ordinance amendment, city council approval or other city agency approval for which application was made to the City of Chicago under this chapter.
+
+(Prior code § 26.1-2; Amend Coun. J. 6-30-10, p. 95061, § 4; Amend Coun. J. 9-8-10, p. 99116, § 4)
