@@ -1,0 +1,5 @@
+# 2-32-380 Appropriations and fees for paying canceled warrants.
+
+The city council shall annually, in its annual appropriation ordinance, provide a suitable appropriation for the payment of such warrants as have been canceled as provided in Section 2-32-370, to the person rightfully entitled thereto, who shall upon demand receive a new warrant in the same amount or so much thereof as he is rightfully entitled to. This new warrant shall be charged to the appropriation and fund provided and specified by the city council in the annual appropriation ordinance referred to herein, and a record of the payment of the same shall be kept upon the register of warrants canceled. Except in cases where the need to issue a replacement warrant is due to an error on the part of the City, the Comptroller shall charge a fee of $30.00 for each replacement warrant requested, to recoup the costs incurred by the City in connection with the request.
+
+(Prior code § 7-28; Amend Coun. J. 11-17-10, p. 107294, Art. I, § 1)
