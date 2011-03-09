@@ -1,0 +1,5 @@
+# 4-276-610 Rules and regulations.
+
+The commissioner of business affairs and consumer protection is hereby empowered to adopt and to enforce rules and regulations relating to any matter pertaining to the administration and enforcement of the provisions of this chapter. The commissioner, or any agent or employee designated in writing by him, is hereby authorized to examine the books, papers and records of any person subject to this chapter during regular business hours, in order to insure that such person is in compliance with this chapter and with rules and regulations promulgated pursuant to this chapter. The commissioner is also authorized hereby, for good cause shown by affidavit, to grant extensions not in excess of 60 days in compliance with this chapter. The commissioner is also authorized to issue regulations exempting commodities subject to unit pricing and to add commodities subject to unit pricing on a showing of, respectively, hardship or good cause.
+
+(Added Coun. J. 12-9-92, p. 25465; Amend Coun. J. 11-19-08, p. 47220, Art. V, § 5; Amend Coun. J. 3-9-11, p. 113698, § 1)
