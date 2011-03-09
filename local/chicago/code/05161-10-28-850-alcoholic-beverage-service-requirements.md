@@ -1,0 +1,5 @@
+# 10-28-850 Alcoholic beverage service – Requirements.
+
+If alcoholic beverages are served at the sidewalk café, the operator must be validly licensed under this code for such sales; provided, however, an owner or manager of an indoor retail market operating a sidewalk café is not required to be licensed for the sale of alcoholic beverages. If alcoholic beverages are served at a sidewalk café operated by an indoor retail market, (i) the retail food establishment selling the alcoholic beverages must be validly licensed under this code for such sales; (ii) the retail food establishment serving the alcoholic beverage must maintain its liquor liability (dramshop) insurance when serving the alcoholic beverages; and (iii) the alcoholic beverages must be served in plastic cups which shall clearly identify the retail food establishment from which each alcoholic beverage was purchased. Alcoholic beverages supplied by the customer or by any person other than the permittee will not be allowed at sidewalk cafés.
+
+(Added Coun. J. 3-15-00, p. 27687, § 4; Amend Coun. J. 3-9-11, p. 113789, § 1)
