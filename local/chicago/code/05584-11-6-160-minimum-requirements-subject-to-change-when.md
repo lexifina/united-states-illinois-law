@@ -1,0 +1,5 @@
+# 11-6-160 Minimum requirements subject to change when.
+
+The commissioner is authorized to promulgate rules and regulations to (1) add minimum requirements to, delete minimum requirements from, or otherwise modify the list of minimum requirements set forth in Section 11-6-060, Section 11-6-070 or Section 11-6-080; and (2) increase or decrease the number of minimum requirements, as set forth in Section 11-6-060, Section 11-6-070 and/or Section 11-6-080, that a legal entity is required to implement at a place of business in order to be certified as a Chicago Green Business; and (3) develop additional or supplemental minimum requirements that must be met by particular types of businesses seeking CGB certification under this chapter, including, but not limited to, restaurants, automobile repair shops, office and retail establishments, hotels, contractors and landscapers. Provided, however, that such duly promulgated rules and regulations shall not apply to any business currently certified as a CGB until such time that such business renews its CGB certification.
+
+(Added Coun. J. 4-13-11, p. 115934, § 2)
