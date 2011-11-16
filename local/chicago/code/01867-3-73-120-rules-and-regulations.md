@@ -1,0 +1,5 @@
+# 3-73-120 Rules and regulations.
+
+The comptroller is authorized to adopt, promulgate and enforce rules and regulations pertaining to the administration and enforcement of this chapter.
+
+(Added Coun. J. 6-19-02, p. 87159, § 6; Amend Coun. J. 11-16-11, p. 13798, Art. I, § 3)
