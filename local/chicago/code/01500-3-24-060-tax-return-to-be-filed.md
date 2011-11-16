@@ -1,0 +1,7 @@
+# 3-24-060 Tax return to be filed.
+
+A. Every owner, manager, or operator of hotel accommodations within the City of Chicago shall file a sworn tax return on a monthly basis with the department of revenue showing tax receipts received with respect to hotel accommodation space rented or leased during the preceding monthly period, upon forms prescribed by the comptroller. At the time of filing said tax return, the owner, manager or operator of hotel accommodations shall pay to the department all taxes due for the period to which the tax return applies. The remittance and return shall be due on the last day of the month following the month for which the return and remittance is made.
+
+B. Notwithstanding any other provision of this chapter, for all periods beginning on or after January 1, 2000, (1) all tax returns shall be filed with the department on an annual basis on or before August 15 of each year in accordance with Sections 3-4-186 and 3-4-189 of this Code, (2) all tax remittances shall be made in accordance with either Section 3-4-187 (payment of actual tax liabilities) or Section 3-4-188 (payment of estimated taxes), and (3) the provisions of Sections 3-4-186, 3-4-187, 3-4-188 and 3-4-189 shall control over any contrary provisions in this chapter regarding the subjects covered by those sections.
+
+(Prior code § 200.2-5; Amend Coun. J. 11-14-91, p. 7458; Amend Coun. J. 11-17-99, p. 18040, § 1.2; Amend Coun. J. 11-16-11, p. 13798, Art. I, § 3)
