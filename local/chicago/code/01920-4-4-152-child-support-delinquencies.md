@@ -1,0 +1,5 @@
+# 4-4-152 Child support delinquencies.
+
+No license shall be issued to or renewed by any applicant or person owning, either directly or indirectly, 25 percent or more of the interest in the applicant, and any license may be revoked, if such applicant or person is delinquent on any court-ordered child support arrearage or has failed to comply with a child support withholding notice. All license applicants shall certify in the license application whether the eligibility requirement set forth in this section have been met. For purposes of this section, the definition of the term "25 percent or more of the interest in the applicant", as set forth in subsection (b) of Section 4-4-150, shall apply. Provided, however, that with respect to those licenses for which a lesser percentage of ownership interest is required, the percentage of ownership set forth in the specific licensing ordinance shall be substituted for the term "25 percent" in such definition.
+
+(Added Coun. J. 5-9-12, p. 27485, § 14)
