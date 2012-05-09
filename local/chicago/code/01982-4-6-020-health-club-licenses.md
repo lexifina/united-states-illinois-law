@@ -1,0 +1,5 @@
+# 4-6-020 Health club licenses.
+
+No regulated business license shall be issued for any health club, fitness center or exercise club, unless the health club, fitness center or exercise club provides proof that (1) either through ownership, or by a contractual relationship with a third party, the applicant has available off-street parking within 500 feet of the licensed premises in an amount equal to ten percent of the capacity of the licensed premises; or (2) the patrons of the applicant have access to parking in an accessory garage located on the same zoning lot as the premises of the applicant in an amount equal to ten percent of the capacity of the licensed premises. This section shall not apply to any premises occupied by a licensed health club, fitness center or exercise club on July 8, 2000 until such time that the premises ceases to be used as a health club, fitness center or exercise club, or to any health club, fitness center or exercise club located in the central business district, as defined in Section 9-4-010 of this Code.
+
+(Added Coun. J. 5-9-12, p. 27485, § 16)
