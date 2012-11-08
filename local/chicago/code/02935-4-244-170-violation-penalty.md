@@ -1,0 +1,7 @@
+# 4-244-170 Violation – Penalty.
+
+(a) Except as otherwise provided in this chapter, and in addition to any other penalty provided by law, any peddler who shall be found liable or guilty of any fraud or misrepresentation, or who shall violate any of the provisions set forth in Article II of this chapter, shall be fined not less than $50.00 nor more than $200.00 for each offense.
+
+(b) Except as otherwise provided in this chapter, and in addition to any other penalty provided by law, any person who violates any of the provisions of Article III of this chapter, including, but not limited to, the noise control limitations set forth in subsection (d) of Section 4-244-164, or who knowingly furnishes false information on the permit application required under Section 4-244-161, shall be subject to a fine of $300.00 for the first offense and $500 thereafter for any subsequent violations. Except as otherwise specifically provided in Article III of this chapter, any person found guilty of three or more violations of any of the provisions of Article III of this chapter within one calendar year shall have his or her street performer’s permit revoked by the department for a period of one calendar year. Permit revocations shall be conducted in accordance with procedures established by the department.
+
+(Added Coun. J. 12-9-92, p. 25465; Amend Coun. J. 5-9-12, p. 27485, § 126; Amend Coun. J. 11-8-12, p. 38872, § 127)
