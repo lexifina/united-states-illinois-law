@@ -1,0 +1,9 @@
+# 11-12-485 Unauthorized reconnection of cut off water supply.
+
+(a) No person, unless acting under the direction of the commissioner, shall reconnect or turn back on any water supply which has been shut off or withheld by the department. The owner of the building, structure or premises for which the water is supplied, the person in possession, charge or control thereof and any person who reconnects or turns back on the water supply, shall be subject to a $500.00 fee imposed by the department of water management.
+
+(b) Any person against whom the department imposes a $500.00 fee pursuant to subsection (a) shall have a right to a hearing to contest the fee, if he or she files a written demand for a hearing within 14 days from the date of notice served by the department assessing the fee. Notice may be served in person or by first class mail. The date of the notice shall be the date notice is delivered, if served in person, or the date notice is deposited in the mail, if served by first class mail. A hearing shall be conducted by the department of administrative hearings within 14 days of receipt of a written demand for a hearing, unless otherwise mutually agreed by the parties. Failure to request or attend a scheduled hearing shall be deemed a waiver of the right to a hearing. A hearing held pursuant to this section shall not determine or otherwise adjudicate liability for any unpaid water rates or charges related to the department’s order to shut off or withhold the water supply which was reconnected or turned back on improperly.
+
+(c) Nothing in this section shall be interpreted as prohibiting the department from collecting any cost and expenses incurred as a result of the unauthorized use of the water supply reconnected in violation of this section and also any unpaid water rates, as provided by other applicable law.
+
+(Added Coun. J. 3-28-01, p. 55444, § 5; Amend Coun. J. 12-4-02, p. 99026, § 1.12; Amend Coun. J. 11-8-12, p. 38872, § 205)
