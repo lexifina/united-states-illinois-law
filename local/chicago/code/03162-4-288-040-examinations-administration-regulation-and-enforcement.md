@@ -1,0 +1,5 @@
+# 4-288-040 Examinations – Administration, regulation and enforcement.
+
+The commissioner is authorized to adopt reasonable rules and regulations necessary or appropriate to implement the requirements of this chapter, including, but not limited to, the time, manner and content of the crane operator’s examination. Such rules and regulations shall (i) enable the department to fully assess the competency and fitness of each applicant to operate the type of crane for which a license under this chapter is being sought and (ii) require the applicant to show or demonstrate an acceptable degree of knowledge of crane operation and related safety practices. Except as otherwise provided in Section 4-288-050, the commissioner shall establish specific examinations for the various types of cranes covered by this chapter. The board shall assist the commissioner in the administration, regulation and enforcement of the examination and licensing provisions of this chapter.
+
+(Added Coun. J. 12-9-92, p. 25465; Amend Coun. J. 6-14-95, p. 2841; Amend Coun. J. 12-11-13, p. 71889, § 3; Amend Coun. J. 11-19-14, p. 98037, § 18; Amend Coun. J. 7-29-15, p. 3653, § 1)
