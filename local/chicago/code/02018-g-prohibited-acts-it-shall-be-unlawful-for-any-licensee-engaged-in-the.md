@@ -1,0 +1,18 @@
+# (g) Prohibited acts. It shall be unlawful for any licensee engaged in the business of immigration assistance to:
+
+(1) in the course of dealing with customers or prospective customers, (i) make any statement that the person can or will obtain special favors from or has special influence with the United States Department of Homeland Security or any other government agency; (ii) retain any compensation for service not performed; (iii) refuse to return documents supplied by, prepared by, or paid for by the customer upon the request of the customer, even if there is a fee dispute between the immigration assistant and the customer; (iv) represent or to advertise, in connection with the provision of assistance in immigration matters, other titles or credentials, including, but not limited to, “notary public” or “immigration consultant,” that could reasonably cause a customer to believe that the person possesses any form of license, accreditation, or official authorization to provide advice on an immigration matter. Provided, however, that a notary public appointed by the Illinois Secretary of State may use the term “notary public” if such use is accompanied by the statement that the person is not an attorney; and (v) to give any legal advice concerning an immigration matter;
+
+(2) state, imply, offer or otherwise represent that a person, business, agency, office or organization is authorized to provide fingerprinting services which will be accepted by the United States Department of Homeland Security for the process of DHS applications or for any other purpose;
+(3) charge fees, directly or indirectly, for referring an individual to an attorney or for any immigration matter not authorized under subsection (c) of this section. Provided, however, that a person may charge a fee for notarizing documents as permitted by the Illinois Notary Public Act;
+
+(4) make any guarantee or promise to a customer, unless there is a basis in fact for such guarantee or promise, and the guarantee or promise is in writing;
+
+(5) represent that a fee may be charged, or to charge a fee, for the distribution, provision or submission of any official document or form issued or promulgated by a state or federal governmental entity, for the referral of the customer to another person or entity that is qualified to provide services or assistance which the licensee will not provide;
+
+(6) disclose any information to, or file any forms or documents with, immigration or other authorities without the knowledge or consent of the customer.
+
+(h) Penalty. In addition to any other penalty provided by law, any person who violates any provision of this section or any rule or regulation promulgated thereunder shall be subject to a fine of not less than $250.00 nor more than $2,500.00 for the first offense and not less than $5,000.00 for a second or any subsequent offense, or imprisonment for a period not to exceed six months, or both, for each offense. Each day that a violation continues shall constitute a separate and distinct offense.
+
+(i) Private right of action. Any person aggrieved by any violation of this section or any rule or regulation promulgated thereunder may bring an action in an appropriate court against any person subject to this section, for injunction against the violation or for such other or additional relief as may be appropriate to deter, prevent or compensate for the violation. It is the express intention of the city council that remedies for violation of this ordinance shall be cumulative.
+
+(Added Coun. J. 5-9-12, p. 27485, § 16; Amend Coun. J. 11-8-12, p. 38872, § 70; Amend Coun. J. 12-9-15, p. 15481, § 3)
