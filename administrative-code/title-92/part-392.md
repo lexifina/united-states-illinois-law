@@ -1,0 +1,5 @@
+# TITLE 92: TRANSPORTATION
+
+## PART 392 DRIVING OF COMMERCIAL MOTOR VEHICLES (TRANSFERRED)
+
+SOURCE: Adopted at 14 Ill. Reg. 15503, effective September 10, 1990; amended at 15 Ill. Reg. 13155, effective August 21, 1991; amended at 18 Ill. Reg. 740, effective January 11, 1994; amended at 18 Ill. Reg. 10359, effective June 15, 1994; amended at 19 Ill. Reg. 13038, effective August 30, 1995; amended at 20 Ill. Reg. 15330, effective November 18, 1996; amended at 23 Ill. Reg. 5093, effective March 31, 1999; amended at 24 Ill. Reg. 1942, effective January 19, 2000; amended at 25 Ill. Reg. 2090, effective January 17, 2001; amended at 26 Ill. Reg. 9002, effective June 5, 2002; amended at 27 Ill. Reg. 9243, effective June 2, 2003; amended at 29 Ill. Reg. 19256, effective November 10, 2005; amended at 32 Ill. Reg. 10425, effective June 25, 2008; amended at 36 Ill. Reg. 13249, effective August 3, 2012; amended at 37 Ill. Reg. 18338, effective November 4, 2013; amended at 40 Ill. Reg. 2042, effective January 8, 2016; transferred to 92 Ill. Adm. Code 3360 (Illinois State Police) pursuant to P.A. 104-0025, at 49 Ill. Reg. 12504.
