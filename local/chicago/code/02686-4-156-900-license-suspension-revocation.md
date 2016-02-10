@@ -1,0 +1,5 @@
+# 4-156-900 License – Suspension – Revocation.
+
+The commissioner may at any time suspend or revoke any license issued under this Article in accordance with Section 4-4-280 if the industrial venue event is being conducted in violation of this code, or any other applicable law, or if such suspension or revocation is necessary to preserve the health or safety of the public. At the time of the suspension or revocation, notice of the suspension or revocation with the reasons therefor shall be mailed to or served upon the licensee or any person designated by the licensee pursuant to Section 4-156-830(a)(1). Unless the license will expire by its own terms before a hearing can be reasonably scheduled, no such suspension or revocation shall take effect until the licensee has been given notice and an opportunity to be heard in accordance with rules and regulations promulgated by the department. If necessary to prevent an immediate threat to the health or safety of the public, the commissioner shall order the licensee to cease operation of the industrial venue event pending the outcome of the hearing.
+
+(Added Coun. J. 2-10-16, p. 18766, § 7)
