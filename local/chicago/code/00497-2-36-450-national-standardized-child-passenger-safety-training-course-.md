@@ -1,0 +1,5 @@
+# 2-36-450 National Standardized Child Passenger Safety Training Course for public education officers.
+
+The fire commissioner shall establish a Child Passenger Safety Program requiring all of the fire department’s public education officers to complete and maintain certification in the 32-hour National Standardized Child Passenger Safety Training Course developed by the National Highway Traffic Safety Administration. Such public education officers shall take the necessary continuing education course(s), as recommended by the national certifying body, to maintain certification as a Child Passenger Safety Technician. The education and any related inspections shall occur at the department’s five District Headquarters and at its Public Education Headquarters by appointment only and at the discretion of the Coordinator of Fire Awareness and Public Education. Information regarding the Child Passenger Safety Program shall be made available on the Chicago Fire Department’s website and through the City of Chicago’s 311 Service Center.
+
+(Added Coun. J. 5-18-16, p. 24131, § 2)
