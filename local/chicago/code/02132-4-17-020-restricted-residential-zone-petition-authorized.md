@@ -1,0 +1,7 @@
+# 4-17-020 Restricted residential zone – Petition authorized.
+
+The legal voters of any precinct within the City that contains residentially zoned property may petition their local alderman, using a Petition form made available online by the City Clerk, to introduce an ordinance establishing that precinct as a restricted residential zone. Such Petition shall specify whether it seeks an ordinance to prohibit within the precinct, and in what combination: (1) all new or additional shared housing units or vacation rentals, or both; or (2) all new or additional shared housing units or vacation rentals, or both, that are not their owner’s primary residence. Upon receiving a Petition containing the signatures of at least 25% of the registered voters of the precinct, and concluding that the Petition is legally sufficient following the posting and review process in Section 4-17-030, the City Clerk shall notify the local alderman of the ward in which the precinct is located. Upon being notified, that alderman, following an assessment of relevant factors within the precinct, including its geography, density and character, the prevalence of residentially zoned property, current shared housing units and vacation rentals in the precinct, and the prevailing viewpoint with regard to the issue raised in the Petition, may introduce an ordinance creating a restricted residential zone in that precinct, in accordance with Section 4-17-040.
+
+(Added Coun. J. 6-22-16, p. 27712, § 11)
+
+---
