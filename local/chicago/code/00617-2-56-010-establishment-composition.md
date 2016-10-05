@@ -1,0 +1,5 @@
+# 2-56-010 Establishment – Composition.
+
+There is hereby established an office of the municipal government to be known as the office of inspector general, which shall include an inspector general and such deputies, assistants and other employees as may be required to implement the powers and duties stated herein. The appropriations available to pay for the expenses of the office of inspector general during each fiscal year shall be not less than fourteen hundredths of one percent (0.14%) of the annual appropriation of all funds contained in the annual appropriation ordinance, as adjusted. For purposes of this section, “as adjusted” means subtracting, before applying the percentage: (i) all funds for services to sister agencies pursuant to intergovernmental agreement as provided in Section 2-56-030, and (ii) all funds appropriated for pension payments above those amounts set forth in the appropriation ordinance for fiscal year 2014.
+
+(Prior code § 19-1; Added Coun. J. 10-4-89, p. 5726; Amend Coun. J. 3-18-15, p. 103771, § 1; Amend Coun. J. 10-5-16, p. 34471, § 5)
