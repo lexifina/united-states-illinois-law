@@ -1,0 +1,5 @@
+# 2-64-020 Board of directors – Statutory authority.
+
+The board of directors provided for by statute and appointed in accordance therewith shall have control and management of all matters pertaining to the Chicago Public Library in accordance with the provisions of the Illinois Local Library Act, as amended. The board shall have the authority to rent out rooms and space within library buildings for private use, but in no event shall any such rental exceed one day or be for the purpose of sale of any thing or service to library patrons, except with the prior approval of the city council. The form of such rental agreements shall be subject to approval of the corporation counsel. The board in its bylaws may impose reasonable fees for the borrowing of films and recordings, as well as reasonable charges for the late return or failure to return library materials of any nature. Nothing in this section or in the bylaws of the board prohibits or restricts the right of the city to prosecute any person under Sections 2-64-040, 2-64-050, and 8-16-127 of this Code.
+
+(Prior code § 23-2; Amend Coun. J. 11-17-93, p. 42192; Amend Coun. J. 11-16-16, p. 38277, § 2)
