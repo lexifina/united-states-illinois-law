@@ -1,0 +1,5 @@
+# 7-12-160 Rabies inoculation certificate.
+
+Application for such license shall be made to the City Clerk. Before a license is issued, a certificate of inoculation against rabies for each dog, issued by the county rabies control officer, or by his deputy, or by a licensed veterinarian, shall be submitted to the City Clerk for examination. No license shall be issued for any dog unless such inoculation certificate bears a date within three years prior to the date of application for license or such other interval as approved by the Department of Agriculture of the State of Illinois. Such certificate shall be returned to the applicant after the current dog license number has been stamped thereon. When applying for a dog license by mail, the certificate of inoculation shall accompany the application. Said certificate shall be returned at the time the license tag is mailed to the applicant.
+
+(Prior code § 98-8.2; Amend Coun. J. 11-16-11, p. 13798, Art. I, § 5; Amend Coun. J. 11-16-16, p. 37901, Art. I, § 20)
