@@ -1,0 +1,5 @@
+# 4-388-075 Annual inspections.
+
+Either the building commissioner or fire commissioner shall conduct an annual inspection of the building, pursuant to a coordinated inspection schedule, including the special club license location and all other uses in the building, for compliance with the applicable provisions of the Municipal Code. The annual inspection shall be performed within 90 days preceding the annual effective date of the license. If, within the 12-month period prior to the date of any inspection required under this section, the building was inspected either by the fire department or department of buildings in connection with a permit inspection, periodic inspection, code compliance inspection or certificate of occupancy, such inspection shall be deemed to meet the inspection requirement herein. The buildings department and fire department are authorized to conduct such additional inspections as they deem necessary to maintain health and safety.
+
+(Added Coun. J. 1-11-06, p. 68371, § 1; Amend Coun. J. 11-15-06, p. 92532, § 1; Amend Coun. J. 5-18-16, p. 24131, § 22; Amend Coun. J. 2-22-17, p. 43916, Art. VIII, § 14)
