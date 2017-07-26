@@ -1,0 +1,5 @@
+# 16-8-100 Recorded notice.
+
+Upon a rezoning of land within a conversion area, the department may record, or require the applicant to record, a notice against the rezoned area or any portion thereof to ensure that the requirements of this chapter are enforced. The notice shall include (a) an accurate legal description of the rezoned area or any portion thereof; (b) a statement that future development is subject to the conversion fee; (c) a statement that the amount of the conversion fee will be determined in accordance with this chapter; and (d) a statement that if the conversion fee is not paid, the department may impose a lien on the rezoned area, or the applicable portion thereof, in accordance with Sec. 16-8-110. After the conversion fee for any development site or portion thereof has been paid, the commissioner shall have the authority to release the notice against such development site, or the applicable portion thereof, upon the applicant’s request and without further city council action.
+
+(Added Coun. J. 7-26-17, p. 53898, § 1)
