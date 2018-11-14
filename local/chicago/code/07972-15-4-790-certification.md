@@ -1,0 +1,5 @@
+# 15-4-790 Certification.
+
+The Fire Commissioner shall examine all persons who file an application for certification as desk clerks as to their qualifications and fitness for duties. If the Fire Commissioner finds such an applicant to be competent, the Fire Commissioner shall, upon payment by the applicant to the Comptroller of a $40.00 certification fee, issue a desk clerk certificate to such applicant, which certificate shall be valid for a period of one year from the date of its issuance. Every desk clerk shall keep said certificate on his person at all times while he is on duty, and said certificate shall be subject to inspection by any officer of the Fire, Police or Building Departments. Renewals of said certificates shall be subject to all the provisions of Sections 15-4-780 to 15-4-840 of this Code.
+
+(Prior code § 90-77; Amend Coun. J. 12-15-92, p. 27387; Amend Coun. J. 11-16-11, p. 13798, Art. I, § 11; Amend Coun. J. 5-18-16, p. 24131, § 102; Amend Coun. J. 11-14-18, p. 90376, Art. V, § 3)
