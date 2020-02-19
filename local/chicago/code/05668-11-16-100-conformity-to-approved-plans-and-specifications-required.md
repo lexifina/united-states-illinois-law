@@ -1,0 +1,7 @@
+# 11-16-100 Conformity to approved plans and specifications – Required.
+
+Any person to whom a permit is issued under this chapter shall strictly comply with any statement, drawing, plan, design or specification submitted to and approved by the building commissioner pursuant to Sections 11-16-050(1) and 11-16-060. No alteration, change or adjustment shall be made to any statement, drawing, plan, design or specification which the building commissioner has approved without the building commissioner’s written consent; nor shall any person otherwise deviate from the terms of any permit issued under this chapter without the building commissioner’s written consent.
+
+Any person who causes any repair or alteration to be made in violation of this section shall be fined $100.00 for the first and second offense; $200.00 for the third and fourth offense; and $300.00 for the fifth and sixth offense. Any seventh or subsequent offense within any calendar year shall result in suspension of the person’s permit in accordance with Section 11-16-290. Any licensed drain layer who violates this section more than six times within any year shall have his license suspended or revoked in accordance with Section 4-28-140 of this Code. No permit suspended or revoked pursuant to this section shall be reinstated until all code violations relating to the suspension or revocation have been remedied and all assessed penalties and fees have been paid.
+
+(Added Coun. J. 2-6-02, p. 78883, § 1; Amend Coun. J. 2-19-20, p. 14473, Art. VI, § 9)
