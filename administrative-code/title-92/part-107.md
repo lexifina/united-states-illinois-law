@@ -1,0 +1,5 @@
+# TITLE 92: TRANSPORTATION
+
+## PART 107 PROCEDURES (TRANSFERRED)
+
+SOURCE: Adopted at 3 Ill. Reg. 5, p. A1, effective February 1, 1979; amended at 3 Ill. Reg. 49, p. 273, effective December 10, 1979; amended at 6 Ill. Reg. 4287, effective April 16, 1982; codified at 8 Ill. Reg. 17979; amended at 10 Ill. Reg. 5876, effective April 1, 1986; amended at 14 Ill. Reg. 2633, effective February 1, 1990; amended at 14 Ill. Reg. 8189, effective May 15, 1990; amended at 18 Ill. Reg. 7881, effective May 6, 1994; amended at 20 Ill. Reg. 6554, effective April 30, 1996; amended at 22 Ill. Reg. 5708, effective March 4, 1998; amended at 22 Ill. Reg. 17023, effective September 30, 1998; amended at 25 Ill. Reg. 7298, effective May 19, 2001; amended at 26 Ill. Reg. 8919, effective June 5, 2002; amended at 28 Ill. Reg. 10066, effective July 1, 2004; amended at 29 Ill. Reg. 660, effective December 20, 2004; recodified at 41 Ill. Reg. 11470; amended at 44 Ill. Reg. 9251, effective May 14, 2020; transferred to 92 Ill. Adm. Code 3000 (Illinois State Police) pursuant to P.A. 104-0025 at 49 Ill. Reg. 12483.
