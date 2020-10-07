@@ -1,0 +1,5 @@
+# 14A-4-401.3.4 Certification statement.
+
+A permit may not be issued unless the application is accompanied by a certification statement, signed by the property owner or the property owner’s authorized agent and any other person deemed necessary by the building official, in which the signatory: (1) acknowledges the penalties that may attach if any work in violation of or beyond the scope of the permit is done on the property identified in the permit application; (2) certifies, under penalty of law, that all construction work under the permit will conform to the requirements of the Chicago Construction Codes; (3) acknowledges that any false statement in the permit application may subject the person making such a statement to a range of civil and criminal penalties; and (4) makes any other acknowledgments or certifications that the building official, in consultation with the Corporation Counsel, may require to implement the requirements of the Municipal Code.
+
+(Amend Coun. J. 7-24-19, p. 3646, § 19; Amend Coun. J. 10-7-20, p. 21791, Art. I, § 5)
