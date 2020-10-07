@@ -1,0 +1,5 @@
+# 14A-6-601.1.4 Document review fee.
+
+Where an inspection by the building official is required by the Municipal Code and the building official determines that documents submitted by the owner will be sufficient to evaluate compliance with applicable requirements of the Municipal Code, the building official is authorized to require or accept the submission of documents, including but not limited to reports, photographs, maintenance agreements, contracts, schedules and sworn affidavits regarding the item which is subject to inspection, instead of conducting an inspection. Where the building official accepts documents instead of conducting a required inspection, the owner must be charged a document review fee equal to the applicable inspection fee. Nothing in this section requires the building official to accept documents instead of conducting a required inspection or precludes the building official from conducting a required inspection and assessing the applicable inspection fee.
+
+(Amend Coun. J. 10-7-20, p. 21791, Art. I, § 19)
