@@ -1,0 +1,7 @@
+# 2-112-200 Health-related agreements authorized under the National and Community Services Trust Act.
+
+The Commissioner is authorized to negotiate and execute agreements, with appropriate persons or entities, including, but not limited to, the Public Health Institute of Metropolitan Chicago, in connection with the implementation of programs authorized under the National and Community Services Trust Act of 1993, codified at 42 U.S.C. 12651, et seq. Such agreements shall contain terms and conditions that the Commissioner deems to be appropriate. The Commissioner is authorized to perform any and all acts, including the expenditure of funds subject to appropriation therefor, as shall be necessary or advisable in connection with the implementation of such agreements, including any renewals thereto, and including provisions providing indemnification. If, pursuant to any such agreement, the Department will act as a host site for a national service volunteer, such agreement shall be subject to review and approval by the Inspector General, or the Inspector General’s designee, for compliance with the provisions of the City’s hiring plan, as defined in subsection (a) of Section 2-56-035, and related policies and procedures.
+
+(Added Coun. J. 7-24-13, p. 57873, § 1; Amend Coun. J. 2-24-21, p. 27657, Art. I, § 1)
+
+Editor’s note – Formerly § 2-112-233. Coun. J. 2-24-21, p. 27657, Art. I, § 1, renumbered former § 2-112-200 as current § 2-112-160.
