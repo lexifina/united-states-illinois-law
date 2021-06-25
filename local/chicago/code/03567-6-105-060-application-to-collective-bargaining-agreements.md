@@ -1,0 +1,5 @@
+# 6-105-060 Application to collective bargaining agreements.
+
+Nothing in this chapter shall be deemed to interfere with, impede, or in any way diminish the right of Employees to bargain collectively with their Employers through representatives of their own choosing in order to establish wages or other conditions of work in excess of the applicable minimum standards of the provisions of this chapter. The minimum wage requirements of this chapter may be waived in a bona fide collective bargaining agreement, but only if the waiver is set forth explicitly in such agreement in clear and unambiguous terms. Nothing in Section 6-105-045 shall be deemed to affect the validity or change the terms of bona fide collective bargaining agreements in force on July 1, 2017. After that date, requirements of Section 6-105-045 may be waived in a bona fide collective bargaining agreement, but only if the waiver is set forth explicitly in such agreement in clear and unambiguous terms. In no event shall Section 6-105-045 apply to any Employee working in the construction industry who is covered by a bona fide collective bargaining agreement.
+
+(Added Coun. J. 6-25-21, p. 32156, § 5)
