@@ -1,0 +1,7 @@
+# 18-29-603.3.7 Plans accompany permit application.
+
+No permit for the installation of any pipe or system of piping taking water from the Chicago Waterworks System for distribution in any building or structure shall be granted until a plan of such water supply or distribution system has been examined and approved by the Commissioner of Buildings or Commissioner of Water Management. Such plan or plans shall be presented with the application for permit and shall clearly show the complete water supply piping system from the service to the plumbing fixtures and other appliances including fire protection equipment, to which such water supply piping system is connected, together with detail drawings of connections to surge tanks, storage tanks, pressure tanks, filters, swimming pools, bathing and display pools, hydrotherapy pools, sterilizers, condensers, compressors, reservoirs, and washers.
+
+For private water systems within the City of Chicago the owner, agent, contractor or permittee shall provide to the Commissioner of Water Management an as-built drawing within 30 days of completion of the private water system. The as-built drawing shall identify the location and size for every main, control valve, meter vault, fire hydrant, line valve, service valve, meter and individual service location connected to the Chicago Water Works System.
+
+(Amend Coun. J. 11-8-12, p. 38872, § 347; Amend Coun. J. 10-14-21, p. 37722, Art. VI, § 4)
