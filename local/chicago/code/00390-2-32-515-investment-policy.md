@@ -1,0 +1,9 @@
+# 2-32-515 Investment policy.
+
+The Treasurer shall adopt a written investment policy which shall address the safety of the principal, liquidity of funds and return on investment. The policy shall be consistent with the provisions of this Code pertaining to investments. Subject to the requirements of this section, the Treasurer may amend the written policy from time to time. Copies of the written policy and any amendments thereto shall be kept on file with the City Clerk and the Comptroller, and shall be submitted annually, or if amended, no later than 30 days after such amendment, to the Chairman of the City Council Committee on Finance and the Chief Financial Officer.
+
+The written investment policy shall include material, relevant, and decision-useful sustainability factors to be considered by the Treasurer in evaluating investment decisions, including, but not limited to: (1) corporate governance and leadership factors; (2) environmental factors; (3) social capital factors; (4) human capital factors; and (5) business model and innovation factors, as provided under the Illinois Sustainable Investing Act, 30 ILCS 238/1, et seq.
+
+The written investment policy shall include a list of the top companies that are coal, oil, and gas reserve owners, ranked by the potential carbon emissions embedded in their reserves, which shall be updated by the Treasurer, at least annually. The Treasurer shall annually report to the Committee on Finance any changes, or whether there have been no changes, to the list. The Treasurer shall not invest any City funds in securities or other obligations of the companies on the list and shall divest from all securities or other obligations of the companies on the list, as soon as practicable or in accordance with the written investment policy.
+
+(Added Coun. J. 1-11-05, p. 40561, § 2; Amend Coun. J. 1-15-20, p. 12834, § 1; Amend Coun. J. 3-23-22, p. 45824, § 1)
