@@ -1,0 +1,5 @@
+# 9-108-070 Report to City Council.
+
+No later than 120 days prior to the expiration of the Smart Streets Pilot Program, the Chicago Department of Transportation and the Department of Finance shall jointly submit a written report to the City Council Committee on Pedestrian and Traffic Safety regarding the performance of the Smart Streets Pilot Program. The report shall include, but shall not be limited to, information to assess the impact of the pilot program and the future potential of automated parking enforcement systems on the following components: traffic safety, especially impacts affecting the most vulnerable road users; vehicle idling and emissions; traffic flow, bus service operations, cycling mobility, and pedestrian mobility; compliance with the City’s laws; ticketing, especially impacts as they affect different population groups and geographic areas; and other relevant outcomes. The report shall also make recommendations to the City Council regarding the establishment of a permanent program that utilizes automated parking enforcement systems.
+
+(Added Coun. J. 3-15-23, p. 61150, Art. I, § 1)
