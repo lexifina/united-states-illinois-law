@@ -1,0 +1,5 @@
+# 2-120-100 Establishment and composition.
+
+There is hereby established a commission to be known as the “North Park Village Commission”. The commission shall consist of eight members, including the alderman of the ward where North Park Village is located or a representative selected by the alderman. The other seven members shall be selected and appointed by the Mayor, including representatives from the Department of Fleet and Facility Management; Department of Housing; Department of Planning and Development; Chicago Police Department; Department of Streets and Sanitation, Bureau of Forestry; Chicago Park District; and the manager of senior housing at North Park Village. The chairperson shall be the representative of the Department of Fleet and Facility Management. The members shall serve until the Mayor appoints a replacement. The members shall serve without compensation.
+
+(Added Coun. J. 3-13-19, p. 96033, § 1; Amend Coun. J. 11-26-19, p. 11390, Art. III, § 8; Amend Coun. J. 11-15-23, p. 6542, Art. I, § 11)
