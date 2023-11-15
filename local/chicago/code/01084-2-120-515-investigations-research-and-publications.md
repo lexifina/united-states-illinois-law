@@ -1,0 +1,5 @@
+# 2-120-515 Investigations, research and publications.
+
+The Commission may also conduct research, public forums and educational programs on tensions between various groups within society, practices of discrimination based on race, color, sex, gender identity, age, religion, disability, national origin, ancestry, sexual orientation, marital status, parental status, military status, source of income, credit history (within the meaning of Section 6-10-053), or criminal history (within the meaning of Section 6-10-054); conduct public hearings to ascertain the status and treatment of various racial, ethnic, religious, cultural and social groups within society; means of alleviation discrimination and bias, and of improving human relations within the city; and issue such publications as may assist in the performance of its function.
+
+(Prior code § 21-53; Added Coun. J. 3-21-90, p. 13523; Amend Coun. J. 11-6-02, p. 96031, § 2; Amend Coun. J. 2-10-16, p. 18514, § 7; Amend Coun. J. 4-27-22, p. 46382, § 6; Amend Coun. J. 11-15-23, p. 5888, § 4)
