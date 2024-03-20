@@ -1,0 +1,7 @@
+# 6-105-070 Notice and posting.
+
+(a) Every Employer shall post in a conspicuous place at each facility where any Covered Employee works that is located within the geographic boundaries of the City a notice advising the Covered Employee of the current minimum Wages under this chapter, and of a Covered Employee’s rights under this chapter, including the Covered Employee’s right to seek redress for wage theft. The notice shall also contain information about human trafficking and resources to help combat it. The Commissioner shall prepare and make available a form notice that satisfies the requirements of this subsection 6-105-070(a). Employers that do not maintain a business facility within the geographic boundaries of the City and households that serve as the worksites for Domestic Workers are exempt from this subsection 6-105-070(a).
+
+(b) With the first paycheck issued to a Covered Employee, and annually with a paycheck issued within 30 days of July 1st, every Employer shall provide a notice advising the Covered Employee of the current minimum Wages under this chapter and information about human trafficking and resources to help combat it. The Commissioner shall prepare and make available a form notice that satisfies the requirements of this subsection 6-105-070(b).
+
+(Added Coun. J. 6-25-21, p. 32156, § 5; Amend Coun. J. 11-9-23, p. 5853, § 7; Amend Coun. J. 3-20-24, p. 10146, § 7)
