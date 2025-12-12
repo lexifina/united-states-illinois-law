@@ -1,0 +1,5 @@
+# TITLE 89: SOCIAL SERVICES
+
+## PART 500 EARLY INTERVENTION PROGRAM (TRANSFERRED)
+
+SOURCE: Adopted at 25 Ill. Reg. 8190, effective July 1, 2001; amended at 27 Ill. Reg. 2611, effective February 7, 2003; amended at 27 Ill. Reg. 13438, effective July 24, 2003; amended at 28 Ill. Reg. 8727, effective June 1, 2004; amended at 29 Ill. Reg. 2254, effective January 31, 2005; amended at 32 Ill. Reg. 2161, effective January 23, 2008; amended at 33 Ill. Reg. 8206, effective June 8, 2009; amended at 38 Ill. Reg. 11086, effective May 12, 2014; amended at 39 Ill. Reg. 14900, effective October 27, 2015; amended at 40 Ill. Reg. 9491, effective June 29, 2016; amended at 44 Ill. Reg. 12739, effective July 20, 2020; amended at 47 Ill. Reg. 1318, effective January 12, 2023; amended at 49 Ill. Reg. 8450, effective June 5, 2025; amended at 49 Ill. Reg. 14654, effective October 30, 2025; amended at 49 Ill. Reg. 16286, effective December 12, 2025; transferred to 23 Ill. Adm. Code 2070 (Department of Early Childhood) pursuant to 325 ILCS 3 at 50 Ill. Reg. 9848.
