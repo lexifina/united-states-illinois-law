@@ -1,0 +1,5 @@
+# 4-288-110 Apprentice crane operators – License required.
+
+An apprentice crane operator’s license may be issued to an individual by the Commissioner authorizing the apprentice to work as an apprentice crane operator under the direct supervision and responsible control of a crane operator properly licensed under this chapter. Applicants for such apprentice license shall submit to the Department a notarized statement from an employer of licensed crane operators under whom the apprentice will be working, or from an officer of a training program approved by the Commissioner. Such statements shall contain a certification that the applicant will receive training under the direct supervision and responsible control of a licensed crane operator. The fee for an apprentice license shall be as provided in Section 4-5-120 of this Code. The apprentice license shall be valid for one year and may be renewed. Expired licenses may only be reinstated within three years of expiration.
+
+(Added Coun. J. 12-9-92, p. 25465; Amend Coun. J. 12-11-13, p. 71889, § 10; Amend Coun. J. 12-19-25, p. 38125, Art. XVII, § 4)
