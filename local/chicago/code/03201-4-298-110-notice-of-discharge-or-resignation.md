@@ -1,0 +1,5 @@
+# 4-298-110 Notice of discharge or resignation.
+
+Whenever a supervising elevator mechanic shall leave or be discharged from the appointment or employ of any elevator mechanic contractor, who is required by this chapter to appoint or employ a supervising elevator mechanic, a written statement giving notice thereof shall be provided within five days by both the employer and the supervising elevator mechanic to the Commissioner. Upon such occurrence, the permit privileges of such elevator mechanic contractor shall, without further action by the Commissioner, stand suspended until the employment or appointment by such elevator mechanic contractor of a supervising elevator mechanic as provided for in Section 4-298-060. A supervising elevator mechanic may transfer to another elevator mechanic contractor upon notice to the Commissioner.
+
+(Added Coun. J. 10-28-97, p. 54722; Amend Coun. J. 9-20-18, p. 84890, Art. II, § 7; Amend Coun. J. 1-26-22, p. 43756, Art. V, § 2; Amend Coun. J. 12-19-25, p. 38125, Art. XIX, § 1)
