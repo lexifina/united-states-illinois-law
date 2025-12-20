@@ -1,0 +1,11 @@
+# 2-92-340 Prequalification of contractors.
+
+(a) The Chief Procurement Officer is hereby authorized to prequalify contractors as the exclusive responsible bidders for: (i) roof repair, (ii) building demolition, (iii) board-up work, (iv) emergency bridge or viaduct repair, or (v) contracts on City-owned real property and for infrastructure repairs or improvements including, but not limited to, for water and sewer infrastructure and roadways, based on such contractors’ responses to a request for qualifications (“R.F.Q.”) which has been publicly advertised and issued by the Chief Procurement Officer for the respective type of work. Any such R.F.Q. shall specify those criteria that the Chief Procurement Officer deems necessary to determine whether respondents are qualified to perform the type of work addressed by the R.F.Q. Such criteria may include the respondent’s financial capability, experience, past performance, adequacy of equipment, ability to perform the work on a timely basis, and other pertinent considerations. The R.F.Q. shall also set forth terms and conditions which will govern the performance of any work which may be awarded to a respondent who becomes prequalified as a responsible bidder.
+
+(b) Respondents shall have at least 20 calendar days from the date of issuance of the R.F.Q. to submit their responses to the Chief Procurement Officer.
+
+(c) After having received responses to the R.F.Q., the Chief Procurement Officer may solicit additional responses to the R.F.Q. for the purpose of adding to the list of prequalified contracts selected pursuant to the R.F.Q. for any work listed in subsection (a). The Chief Procurement Officer shall publicly advertise such solicitation for additional responses. Respondents shall have at least 20 calendar days from the date of such publication to submit their responses to the Chief Procurement Officer.
+
+(d) The Chief Procurement Officer shall publicly advertise any material addenda to the R.F.Q. and respondents shall have at least ten calendar days thereafter to submit their responses to the Chief Procurement Officer.
+
+(Added Coun. J. 5-19-93, p. 32270; Amend Coun. J. 7-19-00, p. 38206, § 1; Amend Coun. J. 4-18-18, p. 76017, § 1; Amend Coun. J. 12-20-25, p. 39283, Art. V, § 3)
