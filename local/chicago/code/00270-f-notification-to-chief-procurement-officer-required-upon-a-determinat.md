@@ -1,0 +1,7 @@
+# (f) Notification to Chief Procurement Officer – Required. Upon a determination of liability for any violation of Chapter 6-105 or Chapter 6-130, the Director shall report such fact to the
+
+Chief Procurement Officer for appropriate action under Section 2-92-320(a)(6), including but not limited to suspension or cancellation of the employer’s current transactions with the City or debarment from doing business with the City.
+
+(g) Annual report to City Council – Required. No later than June 1, 2020, and on or before September 1 of each year thereafter, the Director shall submit to the City Council Committee on Workforce Development, or to its successor committee, a written report describing the activities undertaken by the Office during the previous year, the year being from July 15 to July 14, to implement this section, along with recommendations for improving the efficient and effective enforcement of this section. The chairman of that committee may request the Commissioner or Director, or their respective designees, to appear at a hearing of the committee to explain and respond to questions about such annual report.
+
+(Added Coun. J. 10-31-18, p. 87769, § 1; Amend Coun. J. 7-24-19, p. 3633, § 3; Amend Coun. J. 11-20-19, p. 9510, Art. II, § 3; Amend Coun. J. 6-25-21, p. 32150, § 1; Amend Coun. J. 6-25-21, p. 32156, § 2; Amend Coun. J. 11-7-22, p. 54948, Art. II, § 1; Amend Coun. J. 11-9-23, p. 5853, § 2; Amend Coun. J. 12-13-23, p. 7601, § 1; Amend Coun. J. 3-20-24, p. 10146, § 2; Amend Coun. J. 12-20-25, p. 39283, Art. II, § 2)
