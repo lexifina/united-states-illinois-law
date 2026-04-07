@@ -1,0 +1,5 @@
+# TITLE 59: MENTAL HEALTH
+
+## PART 270 AUTISM RESEARCH FUND SCIENTIFIC REVIEW COMMITTEE (REPEALED)
+
+SOURCE: Adopted at 34 Ill. Reg. 6846, effective April 27, 2010; repealed at 50 Ill. Reg. 5711, effective April 7, 2026.
