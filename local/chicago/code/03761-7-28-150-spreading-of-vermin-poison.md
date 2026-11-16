@@ -1,0 +1,5 @@
+# 7-28-150 Spreading of vermin poison.
+
+It shall be unlawful for any person to spread, or to cause or permit any agent or employee to spread, any poison for the purpose of killing rats, mice, insects, or other vermin, in any public way or public place in the city; and it shall be unlawful for any person to spread or to cause or permit any agent or employee to spread, any poison for such purpose in any yards, court, passageway, or other open place on private premises, or on the outside of any building or structure, or in any place within a building which is open to the general public, or where pet dogs, cats, or other domestic animals or fowls have access, without placing the same in a receptacle of such kind or character that it can be reached only by the kind of vermin which the poison is intended to kill, or without placing a wire or other guard about same in such way that no child, or domestic animal, domestic fowl, or other harmless creature can reach the same.
+
+(Prior code § 99-11)
