@@ -1,0 +1,3 @@
+# 17-13-1003-BB Existing Density.
+
+In the case of building permit applications for the repair, remodeling, or alteration of a *residential building* that has been in lawful existence for 20 or more years and in which there is sufficient documentary evidence provided to the Zoning Administrator that the *residential building* has been converted, altered or used for at least the previous 20 years from the date of application pursuant to this Section for a greater number of *dwelling units* than existed at the time of construction of the *residential building*, the Zoning Administrator is authorized to approve an *administrative adjustment* to make zoning certification for the total *density* not to exceed more than 1 unit above its original construction.
