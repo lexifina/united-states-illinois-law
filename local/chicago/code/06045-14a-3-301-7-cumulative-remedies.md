@@ -1,0 +1,3 @@
+# 14A-3-301.7 Cumulative remedies.
+
+Where Sections 14A-3-302 through 14A-3-315 and other provisions of the Municipal Code provide more than one penalty, legal remedy, or method of enforcement for a type of violation of the Chicago Construction Codes, no one penalty, legal remedy, or method of enforcement limits or impairs the scope, operation, or effectiveness of each or any other authorized penalty, legal remedy, or method of enforcement available for the prevention, restriction, correction or abatement of, penalty for, or recovery of costs related to that violation of the Chicago Construction Codes.
