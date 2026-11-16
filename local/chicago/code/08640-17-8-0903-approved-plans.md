@@ -1,0 +1,3 @@
+# 17-8-0903 Approved Plans.
+
+Planned developments must be consistent with plans that have been adopted by the Plan Commission or approved by the City Council. In furtherance of the foregoing, and in recognition of evolving and changing conditions within the areas which are the subject thereof, all such plans, including any specific information or determinations relating to uses, bulk, height, and other standards contained in such plans, shall be treated as guidelines to inform consideration and not as regulations or requirements in connection with the evaluation of specific planned development proposals. The specific terms and conditions of an approved planned development shall govern to the extent they differ from such guidelines.
