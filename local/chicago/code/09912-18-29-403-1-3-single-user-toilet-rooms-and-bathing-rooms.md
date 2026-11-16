@@ -1,0 +1,3 @@
+# 18-29-403.1.3 Single-user toilet rooms and bathing rooms.
+
+Plumbing fixtures located in single-user toilet rooms and single-user bathing rooms, including family or assisted-use toilet rooms and bathing rooms required by Section 1109.2.1 of the Chicago Building Code, that comply with Sections 18-29-403.1.3.1 through 18-29-403.1.3.3 shall be included when determining whether the required number of plumbing fixtures is provided for a building or tenant space. Where the required number of plumbing fixtures for a building or tenant space is provided through a combination of single-user and separate facilities, the number of fixtures required in separate facilities for each sex shall be reduced proportionally.
