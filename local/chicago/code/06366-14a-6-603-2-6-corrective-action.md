@@ -1,0 +1,3 @@
+# 14A-6-603.2.6 Corrective action.
+
+Where the building official determines that the exterior envelope of a building subject to Section 14A-6-603.2 is in unsafe condition or in need of repair or reinforcement, the building official is authorized to issue a written order to the owner to immediately take temporary measures to protect the public and to begin permanent repairs within a specified time period. The building official may require the owner to undertake a critical examination when the integrity of a building envelope is in doubt. An order issued pursuant to this section does not waive any applicable requirement to obtain a permit for such work.
