@@ -1,0 +1,3 @@
+# 14A-4-404.6.1 Electrical contractor.
+
+Each electrical contractor that will perform electrical work under the permit must be identified on the permit application. Electrical contractors must be registered under Chapter 4-290 of the Municipal Code. Where contracts to install electrical work have been obtained by persons who are not registered as electrical contractors and the contract is assigned or sublet to a registered electrical contractor on a subcontract basis, the name of such registered electrical contractor must immediately be disclosed by the registered electrical contractor to the other party to the contract in writing.
