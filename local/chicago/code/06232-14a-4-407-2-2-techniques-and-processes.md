@@ -1,0 +1,3 @@
+# 14A-4-407.2.2 Techniques and processes.
+
+The permit application must describe the techniques and processes of demolition to be used, including whether explosives will be used, and the experience and expertise of the contractors and subcontractors who will perform the work. The building official will review the application and the nature of nearby buildings, structures and improvements. Where the building official determines that the contractors and subcontractors have sufficient experience and expertise in application of the requested techniques and processes to allow the work to be done safely and efficiently, the permit may issue.
