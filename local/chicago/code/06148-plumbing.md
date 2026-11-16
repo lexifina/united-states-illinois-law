@@ -1,0 +1,4 @@
+# Plumbing:
+
+1. The stopping of leaks in drains or in water, soil, waste, or vent pipes within a building or within 5 feet (1524 mm) of the building foundation. (The removal and replacement of any drain pipe, water, soil, waste, or vent pipe, or concealed trap with new material requires a permit and inspections as provided in the Chicago Construction Codes. For requirements related to work affecting the building drain, see Chapter 11-16 of the Municipal Code.)
+2. The clearing of stoppages or the repairing of leaks in pipes, valves, or fixtures and the removal and reinstallation of water closets, provided that such repairs do not involve or require the replacement or rearrangement of valves, pipes, or fixtures or work beyond 5 feet (1524 mm) from the building foundation. (For requirements related to work affecting the building drain, see Chapter 11-16 of the Municipal Code.)
