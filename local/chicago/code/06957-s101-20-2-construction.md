@@ -1,0 +1,3 @@
+# S101.20.2 Construction.
+
+The smokeproof enclosure shall be separated from the remainder of the building by not less than 2-hour fire barriers constructed in accordance with Section 707 or horizontal assemblies constructed in accordance with Section 711, or both. Openings are not permitted other than the required means of egress doors. The vestibule shall be separated from the stairway or ramp by not less than 2-hour fire barriers constructed in accordance with Section 707 or horizontal assemblies constructed in accordance with Section 711, or both. The open exterior balcony shall be constructed in accordance with the fire-resistance rating requirements for floor assemblies.
