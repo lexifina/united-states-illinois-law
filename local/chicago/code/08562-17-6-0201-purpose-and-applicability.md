@@ -1,0 +1,3 @@
+# 17-6-0201 Purpose and Applicability.
+
+The "POS", Parks and Open Space zoning district is intended to preserve, protect and enhance lands set aside for public open space, public parks and public beaches. Such areas and facilities provide many benefits to city residents and visitors. They provide cultural and recreation opportunities; preserve natural and scenic areas; protect sensitive natural resource areas; and offer refuge from the built, urban environment. The POS district is also intended to be applied to cemetery lands. Other than cemeteries, the POS district is intended to be applied exclusively to public-owned lands.
