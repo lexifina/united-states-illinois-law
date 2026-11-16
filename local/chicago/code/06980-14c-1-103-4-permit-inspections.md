@@ -1,0 +1,3 @@
+# 14C-1-103.4 Permit inspections.
+
+If a permit is required for any conveyance device, the person responsible for such conveyance device shall pre-test such conveyance device in advance of any initial acceptance inspection to ensure that such conveyance device is fully operational prior to the time of inspection. If the pre-test indicates that the conveyance device will not be fully operational at the time scheduled for the initial acceptance inspection, the person responsible for the conveyance device shall, at least two business days in advance of the scheduled initial acceptance inspection, cancel such scheduled inspection by notifying the authority having jurisdiction in writing.
