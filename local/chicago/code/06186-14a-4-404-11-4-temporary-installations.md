@@ -1,0 +1,3 @@
+# 14A-4-404.11.4 Temporary installations.
+
+Where mechanical amusement riding devices are to be installed on a temporary basis, the permit application must be accompanied by a letter from the organization sponsoring the carnival, a letter from the owners of the property where the rides are to be located, a description of toilet facilities, and, if applicable, a permit for use of the public way. Permits for temporary installations may not be issued for terms of more than 14 days. Where a mechanical amusement riding device will be installed on a temporary basis for more than 14 days, a separate permit must be obtained for each 14-day term.
