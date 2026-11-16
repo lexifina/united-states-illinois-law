@@ -1,0 +1,3 @@
+# 18-28-914.2.1 Combustion and dilution air intakes.
+
+Sauna heaters of other than the direct-vent type shall be installed with the draft hood and combustion air intake located outside the sauna room. Where the combustion air inlet and the draft hood are in a dressing room adjacent to the sauna room, there shall be provisions to prevent physically blocking the combustion air inlet and the draft hood inlet, and to prevent physical contact with the draft hood and vent assembly, or warning notices shall be posted to avoid such contact. Any warning notice shall be easily readable, shall contrast with its background, and the wording shall be in letters not less than 1/4 inch (6.4 mm) high.
