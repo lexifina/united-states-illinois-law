@@ -1,0 +1,7 @@
+# 10-36-250 Laws, rules, regulations.
+
+Every person having occasion to use the airport facilities at any airport for any flight or aircraft operation shall observe and obey all laws pertaining to aeronautics and all rules and regulations of the federal and state authorities having jurisdiction of the subject matter of aeronautics and all rules and regulations governing the conduct and operation of said airport adopted by the commissioner of aviation and the orders of the superintendent of said airport directing the time and place of landing and departure of any aircraft.
+
+To prevent or minimize congestion in air transport operations at any airport for public safety and convenience the commissioner of aviation may by order exclude any chartered air transport operator from either airport or limit the chartered air transport operations at any airport and designate the airport at which any aircraft used for chartered air transport operations shall land. If said order is general in its application it shall be published at least 30 days before it becomes effective in the official newspaper of the City of Chicago and in such other newspapers as the commissioner of aviation may choose. If said order is specially applicable to chartered or transport operators named written notice thereof addressed to said chartered air transport operator at his last known address shall be deposited in the United States mails at Chicago at least 30 days before said order becomes effective.
+
+(Prior code § 37-13)
