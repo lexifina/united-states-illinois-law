@@ -1,0 +1,3 @@
+# 18-28-502.8.5.4 Use, dispensing and mixing.
+
+Continuous mechanical ventilation shall be provided for the use, dispensing and mixing of flammable and combustible liquids in open or closed systems in amounts exceeding the maximum allowable quantity per control area and for bulk transfer and process transfer operations. The ventilation rate shall be not less than 1 cfm/ft² [0.00508 m³/(s x m²)] of floor area over the design area. Provisions shall be made for the introduction of makeup air in a manner that will include all floor areas or pits where vapors can collect. Local or spot ventilation shall be provided where needed to prevent the accumulation of hazardous vapors.
