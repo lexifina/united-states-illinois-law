@@ -1,0 +1,3 @@
+# S101.16 Fire fighter’s smoke control panel.
+
+A fire fighter’s smoke control panel for fire department emergency response purposes only shall be provided and shall include manual control or override of automatic control for mechanical smoke control systems. The panel shall be part of the fire command center in high-rise buildings or buildings with smoke-protected assembly seating. In all other buildings, the fire fighter’s smoke control panel shall be installed in a location adjacent to the fire alarm control panel. The fire fighter’s smoke control panel shall comply with Sections S101.16.1 through S101.16.3.
