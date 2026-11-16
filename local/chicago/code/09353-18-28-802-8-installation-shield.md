@@ -1,0 +1,3 @@
+# 18-28-802.8 Installation shield.
+
+Where vents pass through insulated assemblies, an insulation shield constructed of not less than 26 gauge sheet metal shall be installed to provide clearance between the vent and the insulation material. The clearance shall be not less than the clearance to combustibles specified by the vent manufacturer’s installation instructions. Where vents pass through attic space, the shield shall terminate not less than 2 inches (51 mm) above the insulation materials and shall be secured in place to prevent displacement. Insulation shields provided as part of a listed vent system shall be installed in accordance with the manufacturer’s installation instructions.
