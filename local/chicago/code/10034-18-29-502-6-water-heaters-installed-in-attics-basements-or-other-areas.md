@@ -1,0 +1,4 @@
+# 18-29-502.6 Water heaters installed in attics, basements or other areas.
+
+Areas containing a water heater shall be provided with an opening and unobstructed passageway large enough to allow removal of the water heater. The passageway shall not be less than 30 inches (762 mm) high and 22 inches (559 mm) wide and not more than 20 feet (6.1 m) in length when measured along the centerline of the passageway from the opening to the water heater.
+The passageway shall have continuous solid flooring not less than 24 inches (610 mm) wide. A level service space at least 30 inches (762 mm) deep and 30 inches (762 mm) wide shall be present at the front or service side of the water heater. The clear access opening dimensions shall be a minimum of 20 inches by 30 inches (508 mm by 762 mm) where such dimensions are large enough to allow removal of the water heater.
