@@ -1,0 +1,3 @@
+# 18-28-917.5.2 Clearance for listed appliances.
+
+Listed food service counter appliances such as hot plates and griddles, food and dish warmers, and coffee brewers and urns, where installed on combustible surfaces, shall be set on their own bases or legs and shall be installed with a minimum horizontal clearance of 6 inches (150 mm) from combustible material, except that at least a 2-inch (50 mm) clearance shall be maintained between a draft hood and combustible material. Food service counter appliances listed for installation at lesser clearances shall be installed in accordance with their listing and the manufacturers’ instructions.
