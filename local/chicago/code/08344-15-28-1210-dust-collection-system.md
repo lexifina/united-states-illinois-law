@@ -1,0 +1,3 @@
+# 15-28-1210 Dust collection system.
+
+Every existing or dust-producing room and every grinding or dust-producing room hereafter constructed shall have mechanical means of collecting and disposing of the lint, dust, shavings or other fine particles of matter produced therein, and the heating of such room shall be by steam or hot water pipes, equipped with guards as provided under Section 15-24-880 for a drying room. Every such means of collecting dust shall be provided with a dust arrester, collector or precipitator, which will prevent the exhausting of particles of matter heavier than air into the atmosphere.
