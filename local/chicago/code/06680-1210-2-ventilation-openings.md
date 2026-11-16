@@ -1,0 +1,3 @@
+# 1210.2 Ventilation openings.
+
+Ventilation openings in exterior walls located less than 2 feet (610 mm) above the adjacent ground level shall be covered for their entire height and width with perforated sheet metal plates not less than 0.070 inch (1.8 mm) thick, expanded sheet metal plates not less than 0.047 inch (1.2 mm) thick, cast-iron grills or grating, extruded aluminum load-bearing vents, hardware cloth of 0.035 inch (0.89 mm) wire or heavier, or other approved material providing equivalent protection against the entry of rodents. The openings therein shall not exceed 1/4 inch (6.4 mm).
