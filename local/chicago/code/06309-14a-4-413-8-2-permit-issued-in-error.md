@@ -1,0 +1,3 @@
+# 14A-4-413.8.2 Permit issued in error.
+
+Any City official who believes that a permit has been issued in error must notify the building official, who will review the application for permit and relevant portions of the Municipal Code to determine whether the permit was issued in error. If the building official determines that a permit was issued in error, the permit is voidable and subject to revocation. The building official must notify the permit holder of the error, revoke the permit, and allow the permit holder to revise the related application and construction documents to conform to the applicable provisions of the Municipal Code.
