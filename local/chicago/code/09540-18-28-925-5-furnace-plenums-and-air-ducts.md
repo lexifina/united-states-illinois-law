@@ -1,0 +1,3 @@
+# 18-28-925.5 Furnace plenums and air ducts.
+
+A furnace plenum supplied as a part of the air-conditioning equipment shall be installed in accordance with the manufacturers instructions. Where a furnace plenum is not supplied with the equipment, any fabrication and installation instructions provided by the manufacturer shall be followed. The method of connecting supply and return ducts shall facilitate proper circulation of air. Where the air conditioner is installed within a room not large in comparison with the size of the equipment, the air circulated by the equipment shall be handled by ducts that are sealed to the casing of the equipment and that separate the circulating air from the combustion and ventilation air.
