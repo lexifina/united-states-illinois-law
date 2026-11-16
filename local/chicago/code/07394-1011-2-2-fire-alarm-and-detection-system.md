@@ -1,0 +1,3 @@
+# 1011.2.2 Fire alarm and detection system.
+
+Where a change of occupancy occurs that requires a fire alarm and detection system to be provided based on the new occupancy in accordance with Chapter 9 of the Chicago Building Code, such system shall be provided throughout the area where the change of occupancy occurs and shall be integrated with existing alarm notification appliances or systems as directed by the fire code official. Where the building is not equipped with a fire alarm system, alarm notification appliances shall be provided throughout the area where the change of occupancy occurs in accordance with Section 907 of the Chicago Building Code as required for new construction.
