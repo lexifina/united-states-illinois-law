@@ -1,0 +1,3 @@
+# 18-28-307.2.2 Drain pipe materials and sizes.
+
+All components of the condensate disposal system shall be made of cast iron, galvanized steel, copper, polybutylene, polyethylene, ABS, CPVC or PVC pipe or tubing. All components shall be selected for the pressure and temperature rating of the installation. Condensate waste and drain line size shall be not less than 3/4-inch (19 mm) internal diameter and shall not decrease in size from the drain pan connection to the place of condensate disposal. If the drainpipes for more than one unit are manifolded together for condensate drainage, the pipe or tubing shall be sized in accordance with an approved method. All horizontal sections of drain piping shall be installed in uniform alignment at a uniform slope.
