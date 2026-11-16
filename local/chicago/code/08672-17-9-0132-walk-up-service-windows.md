@@ -1,0 +1,3 @@
+# 17-9-0132 Walk-Up Service Windows.
+
+Eating and drinking establishments with a walk-up service window, as the term “walk-up service window” is defined in Section 4-4-339, must provide sufficient queuing area at a minimum of 6 square feet per customer in advance of the walk-up service window to accommodate a minimum of 8 persons, either (i) on the same zoning lot as the use served or (ii) on the abutting public way, subject to public way use approval by the Department of Transportation and, if the establishment is proposing any structure to control or direct customer queuing on the public way, approval by the Department of Business Affairs and Consumer Protection pursuant to Chapter 10-28 of this Code.
