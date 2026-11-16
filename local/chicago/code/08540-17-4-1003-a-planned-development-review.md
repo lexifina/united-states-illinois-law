@@ -1,0 +1,3 @@
+# 17-4-1003-A Planned Development Review.
+
+Floor area bonuses under this Sec. 17-4-1000 may be approved only in accordance with the *planned development* procedures of Sec. 17-13-0600. The Zoning Administrator must review proposed floor area bonus requests and make a recommendation to the Commissioner of Planning and Development and the Chicago Plan Commission. The Commissioner of Planning and Development and the Chicago Plan Commission shall each in turn make a recommendation to the city council. Floor area bonuses may be approved only if they are consistent with the purposes described in Sec. 17-1-0500, Sec. 17-4-1001, and Sec. 17-8-0100.
