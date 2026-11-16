@@ -1,0 +1,3 @@
+# 18-29-312.2 Drainage and vent water test.
+
+The water pressure test for plumbing shall be applied by closing the lower end of the vertical pipes and filling the pipes to the highest opening above the roof with water. The air pressure test for plumbing shall be applied with a force pump and mercury column equal to 10 inches (250 mm) of mercury. The use of spring gauges is prohibited. Special provision shall be made to include all joints and connections to the finished line or face of floors or side walls, so that all vents or revents, including lead work, may be tested with the main stacks. All pipes shall remain uncovered in every part until they have successfully passed the test.
