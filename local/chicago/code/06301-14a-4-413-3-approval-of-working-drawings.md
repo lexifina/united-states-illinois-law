@@ -1,0 +1,3 @@
+# 14A-4-413.3 Approval of working drawings.
+
+All working drawings which are used in the construction of buildings or structures must be either made or checked by the registered design professional or Illinois-licensed professional engineer responsible for the building design. The registered design professional or Illinois-licensed professional engineer must mark each working drawing to certify that such drawings conform to the permitted construction documents. This certification must cover the size of wood or concrete members, the size and weight of structural steel members, and the size, length, and bending of concrete reinforcement, together with the adequacy of all connections.
