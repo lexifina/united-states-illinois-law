@@ -1,0 +1,5 @@
+# 10-36-290 Parking lanes – Pickups.
+
+The commissioner of aviation shall establish parking lanes for a regular ground transportation service as provided in Section 10-36-270 and for taxicabs in the airport vehicle driveway located just west of S. Cicero Avenue. No public passenger vehicle shall enter the airport circular driveway in front of the terminal building except (a) vehicles operated by a regular ground transportation service as provided in Section 10-36-270; (b) public passenger vehicles having seating capacity for more than five passengers when in possession of a single-trip permit or when bringing groups sponsored by school authorities to the airport for educational purposes; and (c) taxicabs when carrying passengers to be delivered to an airline office or when called from the taxicab parking lane to receive passengers. Taxicabs are prohibited from picking up passengers at the airport terminal building and from using airport vehicle driveways in so doing, except after such a taxicab has taken its place in the aforesaid taxicab parking lane.
+
+(Prior code § 37-13.4)
