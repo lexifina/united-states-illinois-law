@@ -1,0 +1,3 @@
+# 18-29-605.2 Soil and ground water.
+
+The installation of a water service pipe shall be prohibited in soil and ground water contaminated with solvents, fuels, organic compounds or other detrimental materials causing permeation, corrosion, degradation or structural failure of the piping material. Where detrimental conditions are suspected, a chemical analysis of the soil and ground water conditions shall be required to ascertain the acceptability of the water service material for the specific installation. Where detrimental conditions exist, approved alternative materials or routing shall be required.
