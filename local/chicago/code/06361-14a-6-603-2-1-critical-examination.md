@@ -1,0 +1,3 @@
+# 14A-6-603.2.1 Critical examination.
+
+For classes of existing buildings or individual buildings, the building official is authorized to require a periodic, close-up visual examination of the entire exterior envelope performed by or under the direct supervision of a registered design professional for the purpose of identifying deficiencies and determining if repair is required. The registered design professional must prepare a signed and sealed report, detailing the scope and findings of the examination, together with recommendations for repair where deficiencies are found, and provide it to the owner.
