@@ -1,0 +1,3 @@
+# 905.2.3 Express risers.
+
+In buildings where the floor level of the highest story is more than 275 feet (83.8 m) above grade plane, individual standpipe systems, as required by Section 905.2.1, shall be supplied by two or more separate risers from the zone fire pump located in the lowest story of the building, except that the number of express risers shall not exceed the number of risers serving that zone; or by individual fire pumps located on the lowest story of each zone taking suction under head from a tank automatically filled by two or more risers from the adjacent lower zone. Such a tank shall have a capacity sufficient to supply the largest pump in the zone at its rated capacity for at least 30 minutes but not less than 10,000 gallons (37,854 L).
