@@ -1,0 +1,4 @@
+# 14A-10-1005.4 Appeal petition.
+
+Any person who is desiring review of a decision or determination of the building official pertaining to a permit or permit application must file a written appeal petition, on a form to be provided, with the chair of the Building Board of Appeals, within 21 days after the decision or determination to be reviewed has been issued by the building official. The appeal petition must
+be accompanied by all supporting information the petitioner wishes to be considered by the Building Board of Appeals. The petitioner must also deliver a copy of the appeal petition and supporting information to the *building official* and, if the petitioner is not the *permit* applicant, to the *permit* applicant. Petitions must be delivered in person or by U.S. mail with delivery confirmation.
