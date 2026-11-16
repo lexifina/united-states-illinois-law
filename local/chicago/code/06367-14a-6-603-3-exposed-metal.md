@@ -1,0 +1,3 @@
+# 14A-6-603.3 Exposed metal.
+
+The owner of a building with sign structures, antennae, canopies, marquees, fire escapes, flagpoles, cornices, smoke stacks, window washing and exterior maintenance systems, and other structures and equipment of metal construction permanently mounted or installed on the exterior of the building, or a freestanding metal sign structure exceeding 25 feet (7620 mm) in height, must obtain and submit written condition assessment reports regarding the exposed metal features as provided in Sections 14A-6-603.3.1 through 14A-6-603.3.4. The application of paint, galvanizing, wrapping, or similar coating is not sufficient to exempt a metal structure from the requirements of this section.
