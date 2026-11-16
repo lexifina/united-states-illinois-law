@@ -1,0 +1,3 @@
+# 17-8-0911 Historic and Cultural Resources.
+
+*Planned developments should give priority to the adaptive reuse of historic buildings which have been designated as a "Chicago Landmark" or color-coded red or orange in the Chicago Historic Resources Survey. Notwithstanding Section 17-8-0901 of the Chicago Zoning Ordinance, in any D district strict compliance with the underlying zoning district as it applies to the Bulk criteria as identified in Section 17-17-0231 may be varied if the relief sought is consistent with the stated Purpose and Intent identified in Section 17-1-0500 and that relief is necessary for the rehabilitation and reuse of these structures, as approved by City Council in accordance with the procedures of Section 17-13-0600.*
