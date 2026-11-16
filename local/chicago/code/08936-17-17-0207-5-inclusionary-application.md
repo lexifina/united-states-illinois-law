@@ -1,0 +1,3 @@
+# 17-17-0207.5 Inclusionary Application.
+
+An application for approval of a residential or mixed use planned development or Type 1 zoning map amendment, in an inclusionary housing area that is located within 2,640 feet of a CTA or METRA rail station entrance or exit or within 1,320 feet of a CTA bus line corridor roadway segment listed in Table 17-17-0400-B in which the application has: (i) all affordable dwelling units required by Section 2-44-085 located on-site, or (ii) 20% or more of the on-site dwelling units are subject to recorded covenant, lien, regulatory agreement, deed restriction, or similar instrument approved by the Department of Housing.
