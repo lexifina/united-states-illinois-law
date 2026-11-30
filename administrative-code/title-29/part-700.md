@@ -1,0 +1,5 @@
+# TITLE 29: EMERGENCY SERVICES, DISASTERS, AND CIVIL DEFENSE
+
+## PART 700 JOINT RULES OF THE ILLINOIS COMMERCE COMMISSION, THE OFFICE OF THE STATE FIRE MARSHAL, AND THE ILLINOIS EMERGENCY MANAGEMENT AGENCY: FIRE PROTECTION AND EMERGENCY SERVICES FOR TELECOMMUNICATIONS FACILITIES
+
+(Editor's Note: This Part is a joint rule of the Illinois Commerce Commission, the Office of the State Fire Marshal, and the Illinois Emergency Management Agency. The text of this Part appears at 83 Ill. Adm. Code 785.)
