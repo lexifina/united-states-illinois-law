@@ -1,0 +1,5 @@
+# TITLE 50: INSURANCE
+
+## PART 851 ACQUISITION OF CONTROL OF A DOMESTIC COMPANY
+
+SOURCE: Recodified from 50 Ill. Adm. Code 851 to 50 Ill. Adm. Code 651 at 41 Ill. Reg. 140.
