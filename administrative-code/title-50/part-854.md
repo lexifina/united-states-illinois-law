@@ -1,0 +1,5 @@
+# TITLE 50: INSURANCE
+
+## PART 854 PRIOR NOTIFICATION OF TRANSACTIONS
+
+SOURCE: Recodified from 50 Ill. Adm. Code 854 to 50 Ill. Adm. Code 654 at 41 Ill. Reg. 145.
