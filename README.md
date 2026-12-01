@@ -32,7 +32,7 @@ The author of a commit is the law that made the change, with an e-mail address t
 
 ## Limits
 
-1968 of the 2859 acts in force listed by the General Assembly are included. An act is included only when its page (or, for a large act, its full text or every article page) has a capture holding section text. Acts marked repealed or renumbered are not read. Left out so far: large act: no capture of its full text or of every article page (98); no section text on the page (527); no capture (217); large act: a page without section text (49). The Public Acts and administrative rules are not included. There is no history before the dates above.
+1968 of the 2859 acts in force listed by the General Assembly are included. An act is included only when its page (or, for a large act, its full text or every article page) has a capture holding section text. Acts marked repealed or renumbered are not read. Left out so far: large act: no capture of its full text or of every article page (98); no section text on the page (527); no capture (217); large act: a page without section text (49). Since 2026-11-30 it also holds Public Acts from 2003 (`session-laws/`), administrative rules (`administrative-code/`), court rules (`court-rules/`) and a city code (`local/`). There is no history before the dates above.
 
 ## Archive additions
 
